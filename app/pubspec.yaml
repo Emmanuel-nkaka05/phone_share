@@ -1,0 +1,18 @@
+name: lan_hub
+description: AirDrop-style file transfer over the local network.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  file_picker: ^8.1.2
+  path_provider: ^2.1.4
+  open_filex: ^4.5.0
+  device_info_plus: ^10.1.2
+
+flutter:
+  uses-material-design: true

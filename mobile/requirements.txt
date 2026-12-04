@@ -1,0 +1,4 @@
+customtkinter>=5.2
+Pillow>=10
+tkinterdnd2>=0.3
+qrcode[pil]>=7.4
